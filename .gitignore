@@ -1,0 +1,110 @@
+# ==============================================================================
+# Flutter & Dart
+# ==============================================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+desktop/windows/flutter/ephemeral/
+desktop/windows/flutter/generated_plugin_registrant.*
+desktop/windows/flutter/generated_plugins.cmake
+desktop/linux/flutter/ephemeral/
+desktop/macos/flutter/ephemeral/
+*.iml
+*.ipr
+*.iws
+
+# ==============================================================================
+# Python Cache & Build Artifacts
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+eggs/
+parts/
+sdist/
+var/
+wheels/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================================================================
+# Python Virtual Environments
+# ==============================================================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==============================================================================
+# IDE & OS Files
+# ==============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================================================================
+# Logs & Temporary Files
+# ==============================================================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ==============================================================================
+# Generated Video, Audio & Temporary Media
+# ==============================================================================
+# Ignore generated output directories and temporary media locations rather than
+# all media extensions globally, so legitimate test fixtures can be committed.
+outputs/
+exports/
+renders/
+generated/
+media_cache/
+tmp_media/
+backend/data/
+
+# ==============================================================================
+# Local Database Files
+# ==============================================================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.db-journal
+
+# ==============================================================================
+# Secrets & Environment Files
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
